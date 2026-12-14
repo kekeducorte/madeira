@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Madeira na construção civil</title>
+<meta name="claude:search" content="Apresentação interativa em slides sobre madeira na construção civil: origem, classificação, umidade, esforços, MLC e CLT, o edifício Mjøstårnet, defeitos, norma NBR 7190:2022, quiz e referências. Navegação por teclado, menu e atividades clicáveis. Visual editorial em tons de madeira, claro e escuro.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Inter:wght@400;600&display=swap">
+<style>
+:root{--bg:#f6f0e6;--ink:#2a1d12;--mut:#6b5a49;--acc:#a8561a;--grn:#2f5a3f;--card:#fffaf1;--ln:#e2d6c3;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17120d;--ink:#f1e6d4;--mut:#b9a88f;--acc:#e0954a;--grn:#7bbf91;--card:#221a13;--ln:#3a2e22;--on:#17120d}}
+:root[data-theme="dark"]{--bg:#17120d;--ink:#f1e6d4;--mut:#b9a88f;--acc:#e0954a;--grn:#7bbf91;--card:#221a13;--ln:#3a2e22;--on:#17120d}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 clamp(15px,1.5vw,19px)/1.5 Inter,system-ui,sans-serif;overflow:hidden}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;margin:0;line-height:1.1}
+h2{font-size:clamp(26px,4vw,46px);margin-bottom:.5em}h3{font-size:1.15em}
+.s{position:absolute;inset:0 0 56px;padding:clamp(18px,4vw,56px);overflow-y:auto;opacity:0;visibility:hidden;transform:translateX(24px);transition:.45s}
+.s.on{opacity:1;visibility:visible;transform:none}
+.k{color:var(--acc);font-weight:600;letter-spacing:.14em;font-size:.72em;text-transform:uppercase;margin-bottom:.6em}
+.g{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.c{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:16px}
+button{font:inherit;color:inherit;cursor:pointer}
+.b{background:var(--card);border:1px solid var(--ln);border-radius:999px;padding:6px 16px}
+.b.a,.b:hover{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.m{color:var(--mut)}.n{border-left:4px solid var(--acc);padding:8px 14px;background:var(--card);border-radius:0 10px 10px 0;margin-top:16px}
+#nav{position:fixed;left:0;right:0;bottom:env(safe-area-inset-bottom,0px);height:56px;display:flex;align-items:center;gap:10px;padding:0 16px;background:var(--bg);border-top:1px solid var(--ln);z-index:5}
+#pg{position:absolute;top:-3px;left:0;height:3px;background:var(--acc);transition:.4s}
+#nav span{margin-left:auto}
+#menu{position:fixed;inset:0;background:var(--bg);z-index:9;padding:32px;overflow:auto;display:none}#menu.o{display:block}
+#menu button,.rt button{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:10px 14px;margin:0 0 8px}
+.cv{display:flex;flex-direction:column;justify-content:center;background:repeating-radial-gradient(circle at 85% 30%,transparent 0 22px,rgba(168,86,26,.14) 22px 24px)}
+.cv h1{font-size:clamp(40px,8vw,96px);font-weight:800;max-width:11em}
+.st{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.bx{height:70px;background:var(--acc);border-radius:6px;transition:.3s;margin:14px 0}
+.bar{height:26px;background:var(--grn);border-radius:6px;width:0;transition:width 1.2s .3s;color:#fff;padding:0 10px;font-size:.8em;line-height:26px;margin:6px 0}
+.on .bar{width:var(--w)}
+.f{min-height:120px;text-align:left}.f b{display:block;font-family:Fraunces,Georgia,serif;font-size:1.1em}
+table{border-collapse:collapse;width:100%}td,th{padding:8px;border-bottom:1px solid var(--ln);text-align:left}
+.v{display:block;text-decoration:none;color:inherit;border:1px solid var(--ln);border-radius:14px;padding:16px;background:var(--card)}
+.v:hover{border-color:var(--acc)}a{color:var(--acc)}
+ol.r{font-size:.82em;padding-left:1.2em}ol.r li{margin-bottom:6px}
+svg{max-width:100%}.ok{color:var(--grn);font-weight:600}.no{color:var(--acc);font-weight:600}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<section class="s cv on" data-t="Capa">
+<div class="k">Materiais de construção</div>
+<h1>Madeira na construção civil</h1>
+<p class="m" style="font-size:1.3em;max-width:30em">Da origem natural às soluções estruturais e industrializadas.</p>
+<p><button class="b a" onclick="go(1)">Começar →</button> <button class="b" onclick="tm()">Tema claro/escuro</button></p>
+</section>
+
+<section class="s" data-t="Roteiro">
+<div class="k">Visão geral</div><h2>O que vamos estudar</h2>
+<div class="g rt" id="rt"></div>
+</section>
+
+<section class="s" data-t="Da árvore à obra">
+<div class="k">01 · Origem e processamento</div><h2>Da árvore ao material de construção</h2>
+<p>A madeira é um material natural, heterogêneo e renovável quando vem de manejo responsável. Clique em cada etapa:</p>
+<div class="st" id="st"></div><div class="c" id="sd"></div>
+</section>
+
+<section class="s" data-t="Classificação">
+<div class="k">02 · Classificação</div><h2>Espécies e grupos de uso</h2>
+<div class="st"><button class="b a" data-f="">Todas</button><button class="b" data-f="Nativa">Nativas</button><button class="b" data-f="Reflorestamento">Reflorestamento</button></div>
+<table id="tb"></table>
+<p class="n">“Dura” e “macia” são categorias gerais: não substituem a classificação técnica para projeto.</p>
+</section>
+
+<section class="s" data-t="Umidade">
+<div class="k">03 · Propriedades físicas</div><h2>Umidade: o que acontece com a peça?</h2>
+<p>Arraste e veja a tendência de variação dimensional. <span class="m">(esquema didático, sem escala real)</span></p>
+<input type="range" id="rg" min="0" max="100" value="50" style="width:100%" aria-label="Umidade do ambiente">
+<div class="m" style="display:flex;justify-content:space-between"><span>Ambiente seco</span><span>Ambiente úmido</span></div>
+<div class="bx" id="bx" style="width:60%"></div>
+<div class="c" id="rs"></div>
+<p class="n"><b>Na obra:</b> armazenar protegido da chuva, ventilado e afastado do solo; aclimatar antes de instalar.</p>
+</section>
+
+<section class="s" data-t="Esforços">
+<div class="k">04 · Propriedades mecânicas</div><h2>Esforços que atuam na madeira</h2>
+<div class="st" id="es"></div>
+<div class="g"><div class="c"><svg id="sv" viewBox="0 0 220 110" role="img" aria-label="Esquema do esforço"></svg></div><div class="c" id="ed"></div></div>
+<p class="m">O dimensionamento considera espécie, classe de resistência, umidade, geometria, apoios e ligações.</p>
+</section>
+
+<section class="s" data-t="MLC × CLT">
+<div class="k">05 · Produtos industrializados</div><h2>MLC × CLT: a direção das fibras</h2>
+<div class="st"><button class="b a" data-m="0">MLC (fibras paralelas)</button><button class="b" data-m="1">CLT (camadas cruzadas)</button></div>
+<div class="g"><div class="c"><svg id="fb" viewBox="0 0 200 100" role="img" aria-label="Camadas de madeira"></svg></div><div class="c" id="fd"></div></div>
+<p class="m">Outros painéis: compensado, MDF, MDP e OSB, formados por lâminas, partículas ou fibras com adesivo e prensagem.</p>
+</section>
+
+<section class="s" data-t="Caso: Mjøstårnet">
+<div class="k">Estudo de caso · Brumunddal, Noruega</div><h2>Mjøstårnet: um arranha-céu de madeira</h2>
+<div class="g">
+<div class="c"><h3>Alturas comparadas (m)</h3>
+<div class="bar" style="--w:100%">Ascent (EUA, 2022) · 86,6</div>
+<div class="bar" style="--w:98.6%">Mjøstårnet · 85,4</div>
+<div class="bar" style="--w:97%">HoHo Tower (Viena) · 84</div>
+<p class="m" style="font-size:.8em">Barras na mesma escala. HoHo é híbrida madeira-concreto, com núcleo de concreto.</p></div>
+<div class="c"><p>Cerca de 3.500 m³ de madeira (aprox. 14 mil árvores), com MLC nas vigas, pilares e treliças e CLT em pisos e paredes.</p><p>Lajes de concreto nos sete pavimentos superiores atendem a conforto e acústica.</p><p class="m">Moral: a madeira engenheirada exige projeto, mas permite grandes alturas.</p></div></div>
+<h3 style="margin:18px 0 8px">Vídeos (abrem em nova aba, em inglês)</h3>
+<div class="g">
+<a class="v" target="_blank" rel="noopener" href="https://www.ted.com/talks/stefan_al_could_we_build_a_wooden_skyscraper?language=en"><b>Could we build a wooden skyscraper?</b><br><span class="m">TED-Ed · Stefan Al · 5 min. Explica a madeira em arranha-céus e o Mjøstårnet.</span></a>
+<a class="v" target="_blank" rel="noopener" href="https://www.theb1m.com/video/engineering-the-world-s-tallest-all-timber-tower"><b>Engineering the World’s Tallest All-Timber Tower</b><br><span class="m">The B1M · engenharia e estabilidade da torre.</span></a>
+<a class="v" target="_blank" rel="noopener" href="https://www.metsagroup.com/metsawood/news-and-publications/videos/reference-mjosa-tower"><b>Mjösa Tower</b><br><span class="m">Metsä Wood · vídeos de referência do projeto.</span></a></div>
+</section>
+
+<section class="s" data-t="Defeitos">
+<div class="k">06 · Inspeção</div><h2>Defeitos e patologias</h2>
+<p class="m">Clique no cartão para ver a causa e a prevenção.</p>
+<div class="g" id="df"></div>
+</section>
+
+<section class="s" data-t="Norma e sustentabilidade">
+<div class="k">07 · Segurança e responsabilidade ambiental</div><h2>ABNT NBR 7190:2022</h2>
+<div class="g"><div class="c"><h3>Série em 7 partes</h3><ol id="np" style="padding-left:1.2em;margin:8px 0"></ol></div>
+<div class="c"><h3>Do projeto à floresta</h3><p>A parte 1 trata de classes de resistência e de critérios de dimensionamento. Especifique espécie ou classe, umidade, tratamento, exposição e ligações.</p><p>Preferir origem legal, documentada e manejo sustentável. Em painéis CLT de pinus, a NBR 7190-1 prevê tratamento preservativo das lamelas (SciELO).</p></div></div>
+<p class="n">Normas são atualizadas: consulte o catálogo oficial da ABNT e um profissional habilitado.</p>
+</section>
+
+<section class="s" data-t="Quiz">
+<div class="k">Verifique o aprendizado</div><h2>Quiz rápido</h2><div id="qz"></div>
+</section>
+
+<section class="s" data-t="Conclusão">
+<div class="k">Encerramento</div><h2>Conclusão</h2>
+<p style="font-size:1.2em;max-width:32em">A madeira é versátil, mas o bom desempenho depende de conhecimento técnico em todas as etapas.</p>
+<div class="g"><div class="c"><h3>Conhecer</h3><p class="m">Espécie, propriedades e classificação.</p></div><div class="c"><h3>Especificar</h3><p class="m">Produto, tratamento e dimensionamento conforme a NBR 7190.</p></div><div class="c"><h3>Conservar</h3><p class="m">Armazenamento, proteção e manutenção.</p></div></div>
+<h2 style="margin-top:28px">Dúvidas?</h2>
+</section>
+
+<section class="s" data-t="Referências">
+<div class="k">Fontes consultadas</div><h2>Referências</h2>
+<ol class="r">
+<li>ABNT. <b>NBR 7190: Projeto de estruturas de madeira</b>, partes 1 a 7. Rio de Janeiro, 2022. Publicação das partes em 29/06/2022, conforme boletim da CBIC: <a target="_blank" rel="noopener" href="https://cbic.org.br/inovacao/2022/07/21/normas-de-madeira-e-destaque-no-boletim-de-normas-tecnicas-da-cbic/">cbic.org.br</a></li>
+<li>CALIL JÚNIOR, C. The new Brazilian timber structures code NBR7190:2022. 2023. DOI 10.52202/069179-0399. <a target="_blank" rel="noopener" href="https://repositorio.usp.br/item/003160947">Repositório USP</a></li>
+<li>PINHEIRO, T. M. Evolução dos sistemas estruturais de madeira na construção civil. XXX Congresso de Iniciação Científica da UNICAMP, 2022. <a target="_blank" rel="noopener" href="https://www.prp.unicamp.br/inscricao-congresso/resumos/2022P19399A36774O127.pdf">PDF</a></li>
+<li>Resistência natural à biodeterioração e NBR 7190-1 em painéis CLT de pinus. <i>Revista Árvore</i>, SciELO. <a target="_blank" rel="noopener" href="https://scielo.br/j/rarv/a/djSc3qXRznYTPLpR9P8JfBD/">scielo.br</a></li>
+<li>MERCADANTE, R. TCC sobre edificação de 7 pavimentos em MLC e CLT. USP. <a target="_blank" rel="noopener" href="https://bdta.abcd.usp.br/directbitstream/86cfbeb2-bfa3-4630-85b3-894b55f43e8e/Mercadante_Rafael_tcc.pdf">PDF</a></li>
+<li>ARCHDAILY. Mjøstårnet: the tower of Lake Mjøsa. <a target="_blank" rel="noopener" href="https://www.archdaily.com/934374/mjostarnet-the-tower-of-lake-mjosa-voll-arkitekter">archdaily.com</a></li>
+<li>DEZEEN. Voll Arkitekter’s Mjøstårnet “helped wooden architecture reach new heights”. 2023. <a target="_blank" rel="noopener" href="https://www.dezeen.com/2023/03/28/mjostarnet-voll-arkitekter-timber-revolution/">dezeen.com</a></li>
+<li>MOELVEN. A renewable journey from seed to the world’s tallest timber building. 2019. <a target="_blank" rel="noopener" href="https://moelven.com/news/news-archive2/2019/a-renewable-journey-from-seed-to-the-worlds-tallest-timber-building/">moelven.com</a></li>
+<li>TRIBUNA PR. Madeira engenheirada: como as árvores podem construir as cidades do futuro. <a target="_blank" rel="noopener" href="https://www.tribunapr.com.br/noticias/parana/madeira-engenheirada-como-as-arvores-podem-construir-as-cidades-do-futuro/">tribunapr.com.br</a></li>
+</ol>
+<p class="m" style="font-size:.8em">Roteiro de base: “Roteiro do Trabalho — Material: Madeira”.</p>
+</section>
+
+<div id="menu"><button class="b" onclick="mn(0)">Fechar ✕</button><h2 style="margin:16px 0">Slides</h2><div id="ml"></div></div>
+<nav id="nav"><div id="pg"></div><button class="b" onclick="go(i-1)" aria-label="Anterior">←</button><button class="b" onclick="go(i+1)" aria-label="Próximo">→</button><button class="b" onclick="mn(1)">Menu</button><span id="ct" class="m"></span></nav>
+
+<script>
+const S=[...document.querySelectorAll('.s')];let i=0;
+const $=id=>document.getElementById(id);
+function go(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,k)=>s.classList.toggle('on',k==i));$('pg').style.width=((i+1)/S.length*100)+'%';$('ct').textContent=(i+1)+' / '+S.length;S[i].scrollTop=0;mn(0);try{history.replaceState(null,'','#s'+(i+1))}catch(e){}}
+function mn(o){$('menu').classList.toggle('o',!!o)}
+function tm(){const r=document.documentElement,d=r.dataset.theme?r.dataset.theme=='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=d?'light':'dark'}
+document.addEventListener('keydown',e=>{if(e.target.type=='range')return;if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(i+1)}if(['ArrowLeft','PageUp'].includes(e.key))go(i-1);if(e.key=='Escape')mn(0)});
+const html=(id,h)=>$(id).innerHTML=h;
+html('rt',S.map((s,k)=>k?`<button onclick="go(${k})"><span class="no">${String(k+1).padStart(2,'0')}</span> ${s.dataset.t}</button>`:'').join(''));
+html('ml',S.map((s,k)=>`<button onclick="go(${k})">${k+1}. ${s.dataset.t}</button>`).join(''));
+function tabs(id,data,fn){const w=$(id);w.innerHTML=data.map((d,k)=>`<button class="b" data-k="${k}">${d[0]}</button>`).join('');w.onclick=e=>{const b=e.target.closest('button');if(!b)return;[...w.children].forEach(x=>x.classList.toggle('a',x==b));fn(data[b.dataset.k])};w.children[0].click()}
+// etapas
+tabs('st',[['Floresta','Árvore em pé: a origem do material. Em manejo responsável, a floresta se regenera.'],['Colheita','Corte autorizado, com documentação de origem.'],['Desdobro','Toragem e serragem transformam toras em peças.'],['Secagem','Controle da umidade, para reduzir defeitos e movimentação.'],['Beneficiamento','Corte, aplainamento e classificação das peças.'],['Obra','Uso e montagem, com armazenamento e proteção adequados.']],d=>html('sd',`<h3>${d[0]}</h3><p>${d[1]}</p>`));
+// espécies
+const E=[['Ipê','Nativa','Alta dureza e durabilidade natural','Pisos, decks e elementos externos'],['Jatobá','Nativa','Madeira densa e resistente','Pisos, esquadrias e peças dimensionadas'],['Peroba','Nativa','Características variam conforme a espécie','Esquadrias, acabamentos'],['Pinus','Reflorestamento','Leve e fácil de trabalhar; requer proteção','Estruturas leves, painéis, formas'],['Eucalipto','Reflorestamento','Propriedades variam entre espécies e tratamentos','Postes, vigas, peças tratadas']];
+function tb(f){html('tb','<tr><th>Espécie</th><th>Origem</th><th>Característica</th><th>Usos</th></tr>'+E.filter(r=>!f||r[1]==f).map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join(''))}
+tb('');document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('a',x==b));tb(b.dataset.f)});
+// umidade
+function um(){const v=+$('rg').value;$('bx').style.width=(60*(0.94+v/100*0.12))+'%';html('rs',v<35?'<h3>Madeira seca</h3><p>Perde água: pode retrair e fissurar.</p>':v>65?'<h3>Madeira úmida</h3><p>Absorve água do ambiente: pode inchar e ficar sujeita a fungos.</p>':'<h3>Equilíbrio</h3><p>A umidade tende a se estabilizar com o ambiente.</p>')}
+$('rg').oninput=um;um();
+// esforços
+const A=(x1,y1,x2,y2)=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--acc)" stroke-width="4" marker-end="url(#h)"/>`;
+const R='<rect x="70" y="40" width="80" height="30" fill="var(--grn)" rx="3"/>';
+const SV=[['Compressão','Força que aperta ou encurta a peça. Ex.: pilares e montantes.','<rect x="95" y="25" width="30" height="60" fill="var(--grn)" rx="3"/>'+A(110,2,110,24)+A(110,108,110,86)],['Tração','Força que puxa e tende a alongar. Ex.: tirantes e ligações.',R+A(68,55,30,55)+A(152,55,190,55)],['Flexão','Carga transversal que curva a peça. Ex.: vigas e caibros.','<path d="M30 50 Q110 75 190 50 L190 62 Q110 87 30 62Z" fill="var(--grn)"/>'+A(110,5,110,52)+'<path d="M30 70l-8 14h16zM190 70l-8 14h16z" fill="var(--mut)"/>'],['Cisalhamento','Uma parte tende a deslizar em relação à outra. Ex.: ligações e apoios.',R+A(90,20,90,40)+A(130,90,130,70)]];
+tabs('es',SV,d=>{html('sv','<defs><marker id="h" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0 0L6 3L0 6z" fill="var(--acc)"/></marker></defs>'+d[2]);html('ed',`<h3>${d[0]}</h3><p>${d[1]}</p>`)});
+// fibras
+const L=(m)=>[0,1,2,3,4].map(k=>{const y=8+k*17,h=k%2&&m;let l='';for(let x=10;x<190;x+=h?9:60)l+=h?`<line x1="${x}" y1="${y+2}" x2="${x}" y2="${y+13}" stroke="var(--on)" stroke-width="2"/>`:`<line x1="${x}" y1="${y+7}" x2="${x+50}" y2="${y+7}" stroke="var(--on)" stroke-width="2"/>`;return`<rect x="10" y="${y}" width="180" height="15" fill="${k%2?'var(--acc)':'var(--grn)'}" rx="2"/>${l}`}).join('');
+const FD=['<h3>MLC · madeira laminada colada</h3><p>Lamelas coladas com fibras predominantemente paralelas. Produz vigas e pilares longos e de grandes dimensões.</p>','<h3>CLT · madeira laminada cruzada</h3><p>Camadas alternam a direção das fibras, formando painéis estáveis para pisos e paredes.</p>'];
+function fb(m){html('fb',L(+m));html('fd',FD[m])}fb(0);
+document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-m]').forEach(x=>x.classList.toggle('a',x==b));fb(b.dataset.m)});
+// defeitos
+const D=[['Rachaduras','Secagem, tensões e variação de umidade','Secar e aclimatar; proteger as extremidades'],['Empenamento','Arqueamento, encurvamento ou torção','Empilhar sobre apoios nivelados e ventilados'],['Nós','Inserção dos galhos, que altera a continuidade das fibras','Classificar e selecionar as peças'],['Apodrecimento','Fungos, geralmente associados à umidade','Controlar umidade; usar tratamento quando indicado'],['Ataque de insetos','Galerias e perda de seção resistente','Preservativos e barreiras construtivas; inspeção'],['Deformação por umidade','Inchaço, retração e movimentação','Especificar a umidade adequada antes de instalar']];
+html('df',D.map(d=>`<button class="c f" aria-pressed="false"><b>${d[0]}</b><span class="m">Toque para ver</span></button>`).join(''));
+document.querySelectorAll('#df button').forEach((b,k)=>b.onclick=()=>{const o=b.getAttribute('aria-pressed')=='true';b.setAttribute('aria-pressed',!o);b.innerHTML=o?`<b>${D[k][0]}</b><span class="m">Toque para ver</span>`:`<b>${D[k][0]}</b><span><b class="no" style="font-size:.8em">Causa</b> ${D[k][1]}</span><br><span><b class="ok" style="font-size:.8em">Prevenção</b> ${D[k][2]}</span>`});
+// norma
+html('np',['Critérios de dimensionamento','Classificação visual e mecânica de peças estruturais','Ensaios em corpos de prova isentos de defeitos (florestas nativas)','Caracterização de peças estruturais','Resistência e rigidez de ligações com conectores mecânicos','Madeira lamelada colada estrutural','Madeira lamelada colada cruzada estrutural'].map(t=>`<li>${t}</li>`).join(''));
+// quiz
+const Q=[['Qual é a diferença de fibras entre MLC e CLT?',['MLC tem fibras paralelas e CLT tem camadas cruzadas','MLC tem fibras cruzadas e CLT paralelas','Não há diferença'],0],['O que tende a ocorrer quando a madeira perde água?',['Incha','Retrai e pode fissurar','Fica mais leve e não muda de dimensão'],1],['Qual esforço atua em vigas e caibros?',['Flexão','Compressão pura','Tração pura'],0],['Qual é a edição atual da norma brasileira de estruturas de madeira citada aqui?',['NBR 7190:1997','NBR 7190:2022, em 7 partes','NBR 7190:2022, em parte única'],1],['Como armazenar a madeira na obra?',['Encostada no solo, sob lona fechada','Elevada, protegida da chuva e ventilada','Ao sol, sem apoios'],1]];
+let sc=0,dn=0;
+html('qz',Q.map((q,k)=>`<div class="c" style="margin-bottom:12px"><b>${k+1}. ${q[0]}</b>${q[1].map((o,j)=>`<button class="b" style="display:block;margin:8px 0;text-align:left" data-q="${k}" data-j="${j}">${o}</button>`).join('')}<div id="f${k}"></div></div>`).join('')+'<div id="sc" class="n"></div>');
+document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{const k=+b.dataset.q;if($('f'+k).textContent)return;const r=+b.dataset.j==Q[k][2];dn++;sc+=r;$('f'+k).innerHTML=r?'<span class="ok">Correto!</span>':'<span class="no">Não foi dessa vez.</span> Resposta: '+Q[k][1][Q[k][2]];html('sc',`Pontuação: ${sc} de ${dn} respondidas (total: ${Q.length}).`)});
+const h=location.hash.match(/^#s(\d+)$/);go(h?h[1]-1:0);
+addEventListener('hashchange',()=>{const m=location.hash.match(/^#s(\d+)$/);if(m)go(m[1]-1)});
+</script>
+</body>
+</html>
